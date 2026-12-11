@@ -1,0 +1,8 @@
+{
+  "name": "Remix Burrows Collective Full",
+  "description": "Design and consulting studio. \nreach out at info@burrowscollective.com or @burrowscollective.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
